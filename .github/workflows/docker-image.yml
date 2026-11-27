@@ -9,7 +9,7 @@ jobs:
     strategy:
       matrix:
         architecture: [x86_64, arm64]
-        python-version: ['3.12','3.13','3.14']
+        python-version: ['3.12','3.13','3.14','3.15']
         include:
           - architecture: x86_64
             runner: ubuntu-latest
